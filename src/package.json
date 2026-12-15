@@ -1,0 +1,9 @@
+{
+  "name": "ai-agent-study-build",
+  "private": true,
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "pdfjs-dist": "4.10.38"
+  }
+}
