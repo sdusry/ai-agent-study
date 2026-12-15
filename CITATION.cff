@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+type: software
+message: "引用互动功能或演示时请引用本软件。引用书中观点、插图、实验与习题时，请另引李博杰的原书及对应小节。"
+title: "Agent 研习室 · 深入理解 AI Agent 互动学习版"
+authors:
+  - name: "Agent Study contributors"
+version: "1.0.0"
+date-released: "2026-12-15"
+repository-code: "https://github.com/sdusry/ai-agent-study"
+license: Apache-2.0
+keywords:
+  - "AI agents"
+  - "interactive learning"
+  - "offline reader"
+references:
+  - type: book
+    authors:
+      - family-names: "李"
+        given-names: "博杰"
+    title: "深入理解 AI Agent：设计原理与工程实践"
+    edition: "3.0"
+    year: 2026
+    month: 12
+    date-released: "2026-12-07"
+    url: "https://github.com/bojieli/ai-agent-book"
+    license: Apache-2.0
+  - type: software
+    authors:
+      - name: "Mozilla Foundation and PDF.js contributors"
+    title: "PDF.js"
+    version: "4.10.38"
+    repository-code: "https://github.com/mozilla/pdf.js"
+    url: "https://github.com/mozilla/pdf.js/tree/v4.10.38"
+    license: Apache-2.0

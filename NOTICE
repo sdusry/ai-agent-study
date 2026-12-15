@@ -1,0 +1,19 @@
+Agent 研习室 · 深入理解 AI Agent 互动学习版
+Copyright 2026 Agent Study contributors
+https://github.com/sdusry/ai-agent-study
+
+原书
+李博杰（Bojie Li）《深入理解 AI Agent：设计原理与工程实践》
+中文 v3.0，2026 年 12 月 7 日
+Copyright 2025 Bojie Li
+https://github.com/bojieli/ai-agent-book
+Apache License, Version 2.0
+
+本项目是独立制作的非官方学习版。原书 PDF 保持原样。
+学习版从 PDF 提取文字、链接和标题，重新排版正文，裁切图表与公式，并为实验和思考题编制索引。网页界面、笔记、学习进度、20 个动画、演示中的示例数据与随堂小测由本项目新增。原书中所引资料的署名见原页。
+
+PDF.js 4.10.38
+Copyright 2024 Mozilla Foundation
+https://github.com/mozilla/pdf.js/tree/v4.10.38
+Apache License, Version 2.0
+网页内嵌 pdfjs-dist 中未经修改的 pdf.min.mjs 和 pdf.worker.min.mjs，保留原许可声明。
